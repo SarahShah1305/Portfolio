@@ -1,0 +1,7 @@
+.DS_Store
+uploads/*
+!uploads/.htaccess
+
+/docs/ADMIN_CREDENTIALS_PRIVATE.txt
+/docs/~$*.docx
+/docs/test-screenshots/source-*.png
